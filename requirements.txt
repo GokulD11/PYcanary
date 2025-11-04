@@ -1,0 +1,5 @@
+typer[all]
+watchdog
+psutil
+requests
+desktop-notifier
