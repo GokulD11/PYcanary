@@ -771,3 +771,121 @@
 2025-11-04 12:10:51,474 [INFO] [FILE_CREATED] C:\\Users\\gokul\\Desktop\\TestFolder\New Text Document.txt
 2025-11-04 12:10:55,563 [WARNING] [FILE_MOVED] C:\\Users\\gokul\\Desktop\\TestFolder\New Text Document.txt -> C:\\Users\\gokul\\Desktop\\TestFolder\gokul123.txt
 2025-11-04 12:11:23,163 [WARNING] [FILE_DELETED] C:\\Users\\gokul\\Desktop\\TestFolder\gokul123.txt
+2025-11-04 13:34:01,425 [INFO] Desktop notifications enabled (DesktopNotifier()).
+2025-11-04 13:34:01,426 [INFO] --- PyCanary Monitor Started ---
+2025-11-04 13:34:01,426 [INFO] Starting to monitor: C:\\Users\\gokul\\Desktop\\TestFolder
+2025-11-04 13:34:01,427 [INFO] Starting to monitor: C:\\Windows\\Temp
+2025-11-04 13:34:01,427 [INFO] Starting to monitor: C:\Users\Public\Documents\company_passwords.txt
+2025-11-04 13:34:01,428 [INFO] Starting to monitor: C:\Users\Public\Downloads\secret_project_plans.docx
+2025-11-04 13:34:01,429 [INFO] Starting to monitor: C:\Temp\aws_keys.ini
+2025-11-04 13:35:44,487 [INFO] Desktop notifications enabled (DesktopNotifier()).
+2025-11-04 13:35:44,488 [INFO] --- PyCanary Monitor Started ---
+2025-11-04 13:35:44,488 [INFO] Starting to monitor: C:\\Users\\gokul\\Desktop\\TestFolder
+2025-11-04 13:35:44,489 [INFO] Starting to monitor: C:\\Windows\\Temp
+2025-11-04 13:35:44,489 [INFO] Starting to monitor: C:\Users\Public\Documents\company_passwords.txt
+2025-11-04 13:35:44,490 [INFO] Starting to monitor: C:\Users\Public\Downloads\secret_project_plans.docx
+2025-11-04 13:35:44,490 [INFO] Starting to monitor: C:\Temp\aws_keys.ini
+2025-11-04 13:35:44,512 [WARNING] [FILE_DELETED] C:\Temp\aws_keys.ini
+2025-11-04 13:35:44,512 [INFO] Starting process monitor...
+2025-11-04 13:35:45,558 [WARNING] [SUSPICIOUS_KEYWORD] Name: 'Discord.exe' (PID: 3004) | CMD: C:\Users\gokul\AppData\Local\Discord\app-1.0.9213\Discord.exe --type=renderer --user-data-dir=C:\Users\gokul\AppData\Roaming\discord --standard-schemes=disclip --secure-schemes=disclip,sentry-ipc --bypasscsp-schemes=sentry-ipc --cors-schemes=sentry-ipc --fetch-schemes=disclip,sentry-ipc --streaming-schemes=disclip --app-user-model-id=com.squirrel.Discord.Discord --app-path=C:\Users\gokul\AppData\Local\Discord\app-1.0.9213\resources\app.asar --no-sandbox --no-zygote --enable-blink-features=EnumerateDevices,AudioOutputDevices --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=6 --time-ticks-at-unix-epoch=-1762018821317768 --launch-time-ticks=203022639492 --field-trial-handle=1788,i,17117069574319666928,9408186865140926923,262144 --disable-features=AllowAggressiveThrottlingWithWebSocket,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,MediaSessionService,SpareRendererForSitePerProcess,UseEcoQoSForBackgroundProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=4484 --enable-node-leakage-in-renderers /prefetch:1
+2025-11-04 13:35:45,829 [WARNING] [FILE_DELETED] C:\Users\Public\Downloads\secret_project_plans.docx
+2025-11-04 13:35:47,356 [WARNING] [FILE_DELETED] C:\Users\Public\Documents\company_passwords.txt
+2025-11-04 13:35:48,208 [WARNING] [SUSPICIOUS_KEYWORD] Name: 'Discord.exe' (PID: 5864) | CMD: C:\Users\gokul\AppData\Local\Discord\app-1.0.9213\Discord.exe --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=audio --video-capture-use-gpu-memory-buffer --user-data-dir=C:\Users\gokul\AppData\Roaming\discord --standard-schemes=disclip --secure-schemes=disclip,sentry-ipc --bypasscsp-schemes=sentry-ipc --cors-schemes=sentry-ipc --fetch-schemes=disclip,sentry-ipc --streaming-schemes=disclip --field-trial-handle=1788,i,17117069574319666928,9408186865140926923,262144 --disable-features=AllowAggressiveThrottlingWithWebSocket,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,MediaSessionService,SpareRendererForSitePerProcess,UseEcoQoSForBackgroundProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=4524 /prefetch:12
+2025-11-04 13:35:49,463 [WARNING] [SUSPICIOUS_KEYWORD] Name: 'mongod.exe' (PID: 15844) | CMD: mongod.exe --dbpath=C:\Program Files\Splunk\var\lib\splunk\kvstore\mongo --storageEngine=wiredTiger --wiredTigerCacheSizeGB=2.250000 --port=8191 --timeStampFormat=iso8601-utc --oplogSize=200 --keyFile=C:\Program Files\Splunk\var\lib\splunk\kvstore\mongo\splunk.key --setParameter=enableLocalhostAuthBypass=0 --setParameter=oplogFetcherSteadyStateMaxFetcherRestarts=0 --setParameter=minSnapshotHistoryWindowInSeconds=5 --setParameter=ocspEnabled=true --replSet=B6DCA819-2DC1-414B-8666-362DBD7F5245 --bind_ip=0.0.0.0 --sslCAFile=C:\Program Files\Splunk\etc\auth\cacert.pem --sslMode=requireSSL --sslAllowInvalidHostnames --sslCertificateSelector=subject=SplunkServerDefaultCert --sslAllowInvalidCertificates --tlsDisabledProtocols=noTLS1_0,noTLS1_1 --sslCipherConfig=ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256:ECDH-ECDSA-AES256-GCM-SHA384:ECDH-ECDSA-AES128-GCM-SHA256:ECDH-ECDSA-AES128-SHA256:AES256-GCM-SHA384:AES128-GCM-SHA256:AES128-SHA256 --noscripting
+2025-11-04 13:35:51,280 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 17172) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\gokul\AppData\Local\Programs\Kiro\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+2025-11-04 13:35:52,582 [WARNING] [SUSPICIOUS_KEYWORD] Name: 'Discord.exe' (PID: 24152) | CMD: C:\Users\gokul\AppData\Local\Discord\app-1.0.9213\Discord.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --user-data-dir=C:\Users\gokul\AppData\Roaming\discord --standard-schemes=disclip --secure-schemes=disclip,sentry-ipc --bypasscsp-schemes=sentry-ipc --cors-schemes=sentry-ipc --fetch-schemes=disclip,sentry-ipc --streaming-schemes=disclip --field-trial-handle=1788,i,17117069574319666928,9408186865140926923,262144 --disable-features=AllowAggressiveThrottlingWithWebSocket,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,MediaSessionService,SpareRendererForSitePerProcess,UseEcoQoSForBackgroundProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=2288 /prefetch:11
+2025-11-04 13:36:57,306 [INFO] [FILE_MODIFIED] C:\\Windows\\Temp\pool_tags_summary.json
+2025-11-04 13:36:57,307 [INFO] [FILE_MODIFIED] C:\\Windows\\Temp\pool_tags_summary.json
+2025-11-04 13:36:57,309 [WARNING] [FILE_DELETED] C:\\Windows\\Temp\DiagOutputDir\Whesvc\default\pool_tags_summary_2025-11-04_07_35_57_009.json
+2025-11-04 13:36:58,571 [INFO] [FILE_CREATED] C:\\Windows\\Temp\pool_tags_summary.json.dup
+2025-11-04 13:36:58,571 [INFO] [FILE_MODIFIED] C:\\Windows\\Temp\pool_tags_summary.json.dup
+2025-11-04 13:36:58,571 [INFO] [FILE_MODIFIED] C:\\Windows\\Temp\DiagOutputDir\Whesvc\default
+2025-11-04 13:36:58,573 [WARNING] [FILE_DELETED] C:\\Windows\\Temp\pool_tags_summary.json.dup
+2025-11-04 13:37:00,008 [INFO] [FILE_CREATED] C:\\Windows\\Temp\DiagOutputDir\Whesvc\default\pool_tags_summary_2025-11-04_08_06_57_307.json
+2025-11-04 13:37:00,009 [INFO] [FILE_MODIFIED] C:\\Windows\\Temp\DiagOutputDir\Whesvc\default
+2025-11-04 13:42:10,325 [INFO] [FILE_MODIFIED] C:\\Windows\\Temp\perftrack_summary.json
+2025-11-04 13:42:10,325 [INFO] [FILE_MODIFIED] C:\\Windows\\Temp\perftrack_summary.json
+2025-11-04 13:42:10,326 [WARNING] [FILE_DELETED] C:\\Windows\\Temp\DiagOutputDir\Whesvc\perf\perftrack_summary_2025-11-04_07_55_58_126.json
+2025-11-04 13:42:11,652 [INFO] [FILE_CREATED] C:\\Windows\\Temp\perftrack_summary.json.dup
+2025-11-04 13:42:11,653 [INFO] [FILE_MODIFIED] C:\\Windows\\Temp\perftrack_summary.json.dup
+2025-11-04 13:42:11,654 [INFO] [FILE_MODIFIED] C:\\Windows\\Temp\DiagOutputDir\Whesvc\perf
+2025-11-04 13:42:11,654 [WARNING] [FILE_DELETED] C:\\Windows\\Temp\perftrack_summary.json.dup
+2025-11-04 13:42:12,936 [INFO] [FILE_CREATED] C:\\Windows\\Temp\DiagOutputDir\Whesvc\perf\perftrack_summary_2025-11-04_08_12_10_325.json
+2025-11-04 13:42:12,937 [INFO] [FILE_MODIFIED] C:\\Windows\\Temp\DiagOutputDir\Whesvc\perf
+2025-11-04 13:54:37,408 [INFO] Desktop notifications enabled (DesktopNotifier()).
+2025-11-04 13:54:37,410 [INFO] --- PyCanary Monitor Started ---
+2025-11-04 13:54:37,410 [INFO] Starting to monitor: D:\\Cs\\PersonalDocs
+2025-11-04 13:54:37,411 [INFO] Starting to monitor: D:\\Cs\\Finance
+2025-11-04 13:54:37,413 [INFO] Starting process monitor...
+2025-11-04 13:54:38,461 [WARNING] [SUSPICIOUS_KEYWORD] Name: 'Discord.exe' (PID: 3004) | CMD: C:\Users\gokul\AppData\Local\Discord\app-1.0.9213\Discord.exe --type=renderer --user-data-dir=C:\Users\gokul\AppData\Roaming\discord --standard-schemes=disclip --secure-schemes=disclip,sentry-ipc --bypasscsp-schemes=sentry-ipc --cors-schemes=sentry-ipc --fetch-schemes=disclip,sentry-ipc --streaming-schemes=disclip --app-user-model-id=com.squirrel.Discord.Discord --app-path=C:\Users\gokul\AppData\Local\Discord\app-1.0.9213\resources\app.asar --no-sandbox --no-zygote --enable-blink-features=EnumerateDevices,AudioOutputDevices --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=6 --time-ticks-at-unix-epoch=-1762018821317768 --launch-time-ticks=203022639492 --field-trial-handle=1788,i,17117069574319666928,9408186865140926923,262144 --disable-features=AllowAggressiveThrottlingWithWebSocket,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,MediaSessionService,SpareRendererForSitePerProcess,UseEcoQoSForBackgroundProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=4484 --enable-node-leakage-in-renderers /prefetch:1
+2025-11-04 13:54:40,986 [WARNING] [SUSPICIOUS_KEYWORD] Name: 'Discord.exe' (PID: 5864) | CMD: C:\Users\gokul\AppData\Local\Discord\app-1.0.9213\Discord.exe --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=audio --video-capture-use-gpu-memory-buffer --user-data-dir=C:\Users\gokul\AppData\Roaming\discord --standard-schemes=disclip --secure-schemes=disclip,sentry-ipc --bypasscsp-schemes=sentry-ipc --cors-schemes=sentry-ipc --fetch-schemes=disclip,sentry-ipc --streaming-schemes=disclip --field-trial-handle=1788,i,17117069574319666928,9408186865140926923,262144 --disable-features=AllowAggressiveThrottlingWithWebSocket,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,MediaSessionService,SpareRendererForSitePerProcess,UseEcoQoSForBackgroundProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=4524 /prefetch:12
+2025-11-04 13:54:42,244 [WARNING] [SUSPICIOUS_KEYWORD] Name: 'mongod.exe' (PID: 15844) | CMD: mongod.exe --dbpath=C:\Program Files\Splunk\var\lib\splunk\kvstore\mongo --storageEngine=wiredTiger --wiredTigerCacheSizeGB=2.250000 --port=8191 --timeStampFormat=iso8601-utc --oplogSize=200 --keyFile=C:\Program Files\Splunk\var\lib\splunk\kvstore\mongo\splunk.key --setParameter=enableLocalhostAuthBypass=0 --setParameter=oplogFetcherSteadyStateMaxFetcherRestarts=0 --setParameter=minSnapshotHistoryWindowInSeconds=5 --setParameter=ocspEnabled=true --replSet=B6DCA819-2DC1-414B-8666-362DBD7F5245 --bind_ip=0.0.0.0 --sslCAFile=C:\Program Files\Splunk\etc\auth\cacert.pem --sslMode=requireSSL --sslAllowInvalidHostnames --sslCertificateSelector=subject=SplunkServerDefaultCert --sslAllowInvalidCertificates --tlsDisabledProtocols=noTLS1_0,noTLS1_1 --sslCipherConfig=ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256:ECDH-ECDSA-AES256-GCM-SHA384:ECDH-ECDSA-AES128-GCM-SHA256:ECDH-ECDSA-AES128-SHA256:AES256-GCM-SHA384:AES128-GCM-SHA256:AES128-SHA256 --noscripting
+2025-11-04 13:54:43,576 [WARNING] [SUSPICIOUS_KEYWORD] Name: 'Discord.exe' (PID: 24152) | CMD: C:\Users\gokul\AppData\Local\Discord\app-1.0.9213\Discord.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --user-data-dir=C:\Users\gokul\AppData\Roaming\discord --standard-schemes=disclip --secure-schemes=disclip,sentry-ipc --bypasscsp-schemes=sentry-ipc --cors-schemes=sentry-ipc --fetch-schemes=disclip,sentry-ipc --streaming-schemes=disclip --field-trial-handle=1788,i,17117069574319666928,9408186865140926923,262144 --disable-features=AllowAggressiveThrottlingWithWebSocket,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,MediaSessionService,SpareRendererForSitePerProcess,UseEcoQoSForBackgroundProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=2288 /prefetch:11
+2025-11-04 13:54:44,889 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25224) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\gokul\AppData\Local\Programs\Kiro\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+2025-11-04 13:55:10,972 [INFO] --- PyCanary Monitor Stopped ---
+2025-11-04 13:55:56,085 [INFO] Desktop notifications enabled (DesktopNotifier()).
+2025-11-04 13:55:56,086 [INFO] --- PyCanary Monitor Started ---
+2025-11-04 13:55:56,086 [INFO] Starting to monitor: D:\\Cs\\PersonalDocs
+2025-11-04 13:55:56,087 [INFO] Starting to monitor: D:\\Cs\\Finance
+2025-11-04 13:55:56,090 [INFO] Starting process monitor...
+2025-11-04 13:55:58,203 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25224) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\gokul\AppData\Local\Programs\Kiro\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+2025-11-04 13:56:56,513 [INFO] [FILE_MODIFIED] D:\\Cs\\Finance\hdfc_creds.txt
+2025-11-04 13:57:23,909 [WARNING] [FILE_DELETED] D:\\Cs\\Finance\hdfc_creds.txt
+2025-11-04 13:57:46,215 [INFO] [FILE_CREATED] D:\\Cs\\Finance\New Text Document.txt
+2025-11-04 13:57:50,249 [WARNING] [FILE_MOVED] D:\\Cs\\Finance\New Text Document.txt -> D:\\Cs\\Finance\hdfc_creds.txt
+2025-11-04 13:58:29,303 [INFO] [FILE_MODIFIED] D:\\Cs\\Finance\hdfc_creds.txt
+2025-11-04 13:58:51,288 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25824) | CMD: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 13:59:37,615 [ERROR] Failed to send webhook: HTTPSConnectionPool(host='canary.discord.com', port=443): Max retries exceeded with url: /api/webhooks/1435088375223943320/kWUu9U6y1h8GAlKCzOjeD9I2OsNLvQv-dgZDedfWFrdWvneqJKbuc2tpvNqE13qWINLx (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001F865D23CB0>: Failed to establish a new connection: [WinError 10051] A socket operation was attempted to an unreachable network'))
+2025-11-04 13:59:44,879 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 20180) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 13:59:44,883 [ERROR] Failed to send webhook: HTTPSConnectionPool(host='canary.discord.com', port=443): Max retries exceeded with url: /api/webhooks/1435088375223943320/kWUu9U6y1h8GAlKCzOjeD9I2OsNLvQv-dgZDedfWFrdWvneqJKbuc2tpvNqE13qWINLx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001F865D23560>: Failed to resolve 'canary.discord.com' ([Errno 11001] getaddrinfo failed)"))
+2025-11-04 14:00:13,461 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 8576) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 14:15:48,164 [INFO] --- PyCanary Monitor Stopped ---
+2025-11-04 14:17:38,171 [INFO] Desktop notifications enabled (DesktopNotifier()).
+2025-11-04 14:17:38,172 [INFO] --- PyCanary Monitor Started ---
+2025-11-04 14:17:38,172 [INFO] Starting to monitor: D:\\Cs\\PersonalDocs
+2025-11-04 14:17:38,173 [INFO] Starting to monitor: D:\\Cs\\Finance
+2025-11-04 14:17:38,175 [INFO] Starting process monitor...
+2025-11-04 14:17:40,257 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 8576) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 14:17:41,340 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 20180) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 14:17:42,336 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25224) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\gokul\AppData\Local\Programs\Kiro\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+2025-11-04 14:17:43,420 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25824) | CMD: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 14:18:49,222 [WARNING] [FILE_CREATED] D:\\Cs\\Finance\New Text Document.txt
+2025-11-04 14:19:04,054 [WARNING] [FILE_MOVED] D:\\Cs\\Finance\New Text Document.txt -> D:\\Cs\\Finance\moved.txt
+2025-11-04 14:19:42,226 [WARNING] [FILE_MODIFIED] D:\\Cs\\Finance\moved.txt
+2025-11-04 14:19:54,132 [WARNING] [FILE_DELETED] D:\\Cs\\Finance\moved.txt
+2025-11-04 14:20:01,002 [INFO] --- PyCanary Monitor Stopped ---
+2025-11-04 15:51:30,718 [INFO] Desktop notifications enabled (DesktopNotifier()).
+2025-11-04 15:51:30,719 [INFO] --- PyCanary Monitor Started ---
+2025-11-04 15:51:30,720 [INFO] Starting to monitor: D:\\Cs\\PersonalDocs
+2025-11-04 15:51:30,720 [INFO] Starting to monitor: D:\\Cs\\Finance
+2025-11-04 15:51:30,722 [INFO] Starting process monitor...
+2025-11-04 15:51:32,808 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 8576) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 15:51:35,663 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 20180) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 15:51:39,341 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25224) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\gokul\AppData\Local\Programs\Kiro\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+2025-11-04 15:51:45,902 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25824) | CMD: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 15:51:47,467 [WARNING] [FILE_CREATED] D:\\Cs\\Finance\New Text Document.txt
+2025-11-04 15:51:50,581 [WARNING] [FILE_MOVED] D:\\Cs\\Finance\New Text Document.txt -> D:\\Cs\\Finance\new.txt
+2025-11-04 15:52:06,614 [INFO] --- PyCanary Monitor Stopped ---
+2025-11-04 15:52:24,695 [INFO] Desktop notifications enabled (DesktopNotifier()).
+2025-11-04 15:52:24,696 [INFO] --- PyCanary Monitor Started ---
+2025-11-04 15:52:24,696 [INFO] Starting to monitor: D:\\Cs\\PersonalDocs
+2025-11-04 15:52:24,696 [INFO] Starting to monitor: D:\\Cs\\Finance
+2025-11-04 15:52:24,700 [INFO] Starting process monitor...
+2025-11-04 15:52:26,802 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 8576) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 15:52:28,130 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 20180) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 15:52:30,584 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25224) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\gokul\AppData\Local\Programs\Kiro\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+2025-11-04 15:52:31,928 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25824) | CMD: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 15:54:22,170 [INFO] --- PyCanary Monitor Stopped ---
+2025-11-04 15:55:54,462 [INFO] Desktop notifications enabled (DesktopNotifier()).
+2025-11-04 15:55:54,463 [INFO] --- PyCanary Monitor Started ---
+2025-11-04 15:55:54,463 [INFO] Starting to monitor: D:\\Cs\\PersonalDocs
+2025-11-04 15:55:54,464 [INFO] Starting to monitor: D:\\Cs\\Finance
+2025-11-04 15:55:54,467 [INFO] Starting process monitor...
+2025-11-04 15:55:56,691 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 8576) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 15:55:58,221 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 20180) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 15:55:59,668 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25224) | CMD: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\gokul\AppData\Local\Programs\Kiro\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+2025-11-04 15:56:01,394 [WARNING] [SUSPICIOUS_PROCESS] Name: 'powershell.exe' (PID: 25824) | CMD: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-11-04 15:56:24,144 [WARNING] [FILE_DELETED] D:\\Cs\\Finance\new.txt
+2025-11-04 15:57:05,137 [WARNING] [FILE_CREATED] D:\\Cs\\Finance\New Text Document.txt
+2025-11-04 15:57:19,356 [WARNING] [FILE_DELETED] D:\\Cs\\Finance\New Text Document.txt
+2025-11-04 15:59:29,583 [INFO] --- PyCanary Monitor Stopped ---

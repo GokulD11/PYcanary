@@ -3,3 +3,4 @@ watchdog
 psutil
 requests
 desktop-notifier
+plyer

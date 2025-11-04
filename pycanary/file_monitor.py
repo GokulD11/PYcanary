@@ -12,7 +12,7 @@ class FileChangeHandler(FileSystemEventHandler):
 
     def on_created(self, event):
         msg = f"[FILE_CREATED] {event.src_path}"
-        alerter.log_alert(msg, level="info")
+        alerter.log_alert(msg, level="warning")
 
     def on_deleted(self, event):
         msg = f"[FILE_DELETED] {event.src_path}"
@@ -20,7 +20,7 @@ class FileChangeHandler(FileSystemEventHandler):
 
     def on_modified(self, event):
         msg = f"[FILE_MODIFIED] {event.src_path}"
-        alerter.log_alert(msg, level="info")
+        alerter.log_alert(msg, level="warning")
 
 def start_monitoring(paths: list):
     """Starts file monitoring on a list of paths."""
